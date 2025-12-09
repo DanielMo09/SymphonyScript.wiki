@@ -1,3 +1,3 @@
 Welcome to the SymphonyScript wiki!
 
-Here will be explained how you can program in SymphonyScript
+Here you will get explained how you can program in SymphonyScript
