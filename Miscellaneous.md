@@ -1,0 +1,2 @@
+Due to having limited functions, it is possible to have pure assembly injected into the code with `asm(code)` and is very much reccomended in this current state.
+Soon a lot more functions will be added to reduce the need of adding in pure assembly, though unfortunately you will need this function for the most scripts even though this entire programming language is made to simplify the coding process.
