@@ -1,4 +1,4 @@
-Currently the only function added but not working is the `if expression {}` function, if you are able to fix it, please let me know in form of opening a issue!
+Currently the only function added is the `if expression {}` function, which after many hours of just troubleshooting finally works
 
 Added operators are:
 * `=` (alias for ==)
